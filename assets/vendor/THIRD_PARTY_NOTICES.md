@@ -7,6 +7,7 @@ These files are unmodified copies of published npm packages, included so the sit
 | firebase-app-compat.js, firebase-auth-compat.js, firebase-firestore-compat.js | firebase (Firebase JS SDK, Google) | 12.19.0 | Apache-2.0 |
 | jspdf.umd.min.js | jspdf | 4.2.1 | MIT |
 | jspdf.plugin.autotable.min.js | jspdf-autotable | 5.0.9 | MIT |
+| pdfjs/pdf.min.mjs, pdfjs/pdf.worker.min.mjs | pdfjs-dist (PDF.js, Mozilla), `legacy/build` | 6.5.438 | Apache-2.0 (pdfjs/LICENSE) |
 
 Each package's full licence text is in its npm tarball (`LICENSE`) and repository.
 

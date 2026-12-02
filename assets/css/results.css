@@ -1,0 +1,71 @@
+/* assets/css/results.css : the result popup (home page), the result PDF page and the roll-number search page.
+   Built only from the shared tokens in style.css, so all five skins work. */
+
+/* ---------- popup ---------- */
+.rs-pop .spsc-box{max-width:28rem;padding:2rem 1.6rem 1.5rem}
+.rs-kick{display:block;font:400 .66rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:0 0 .8rem}
+.rs-pop h2{font:var(--hw) 2.1rem/1.08 var(--serif);letter-spacing:var(--hls);margin:0 0 .6rem;text-transform:var(--ht);text-shadow:var(--tg)}
+.rs-pop p{margin:.3rem 0 1rem;font-size:.95rem;color:var(--mut)}
+.rs-pop .rs-fine{font-size:.78rem;margin:1.1rem 0 0;line-height:1.5}
+.rs-pop .rs-skip{display:block;margin:.7rem auto 0;border:0;background:none;color:var(--mut);font:400 .88rem var(--sans);cursor:pointer;padding:.4rem .8rem;text-decoration:underline;text-underline-offset:4px}
+.rs-pop .rs-skip:hover{color:var(--ink)}
+.rs-pop a.spsc-btn{text-decoration:none;text-align:center}
+.rs-num{display:flex;gap:1.4rem;margin:0 0 1.1rem;padding:.8rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rs-num b{display:block;font:var(--hw) 1.7rem/1.1 var(--serif);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+.rs-num span{display:block;margin-top:.2rem;font:400 .62rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+
+/* ---------- shared bits on the two result pages ---------- */
+.rs .hero.lead p{max-width:34rem}
+.rs .cta{align-items:center}
+.rs-fine{font-size:.84rem;color:var(--mut);line-height:1.6;margin:.9rem 0 0}
+.rs-fine a{color:var(--mut)}
+.rs-fine a:hover{color:var(--ink)}
+.rs-ext{display:inline-block;margin-left:.15rem;font-size:.8em}
+
+/* ---------- PDF viewer ---------- */
+.rs-bar{position:sticky;top:.5rem;z-index:20;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:1.4rem 0 1rem;padding:.5rem .65rem;
+  background:var(--solid);border:var(--bw) solid var(--line2);border-radius:var(--r);box-shadow:var(--sh);-webkit-backdrop-filter:var(--bf);backdrop-filter:var(--bf)}
+.rs-bar .sp{flex:1}
+.rs-bar .b{padding:.4rem .8rem;font-size:.84rem;min-width:2.4rem}
+.rs-bar label{display:flex;align-items:center;gap:.45rem;font:400 .66rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.rs-bar input{width:3.6rem;font:400 .95rem var(--sans);letter-spacing:0;color:var(--ink);background:var(--inp);border:1px solid var(--line2);border-radius:var(--ro);padding:.35rem .45rem;text-align:center}
+.rs-bar input:focus{outline:none;border-color:var(--ink)}
+.rs-bar .zl{font:400 .66rem/1 var(--mono);letter-spacing:.08em;color:var(--mut);min-width:2.6rem;text-align:center}
+.rs-pages{overflow-x:auto;padding-bottom:.4rem}
+.rs-sheet{position:relative;display:block;margin:0 auto 1rem;width:calc(var(--z,1) * 100%);aspect-ratio:595 / 842;background:#fff;
+  border:1px solid var(--line2);box-shadow:var(--sh);scroll-margin-top:5rem}
+.rs-sheet canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rs-sheet .pn{position:absolute;left:.6rem;bottom:.5rem;font:400 .62rem/1 var(--mono);letter-spacing:.1em;color:#777;text-transform:uppercase;pointer-events:none}
+.rs-sheet.load::after{content:"";position:absolute;left:50%;top:50%;width:1.6rem;height:1.6rem;margin:-.8rem 0 0 -.8rem;border:2px solid #ccc;border-top-color:#333;border-radius:50%;animation:rs-spin .8s linear infinite}
+@keyframes rs-spin{to{transform:rotate(360deg)}}
+.rs-hl{position:absolute;left:6%;width:89.4%;background:var(--acc);opacity:.2;outline:2px solid var(--acc);outline-offset:0;pointer-events:none;animation:rs-pulse 1.4s ease-in-out 3}
+@keyframes rs-pulse{50%{opacity:.38}}
+@media (prefers-reduced-motion:reduce){.rs-hl{animation:none}.rs-sheet.load::after{animation:none}}
+.rs-fail{border:1px solid var(--line2);border-radius:var(--ro);padding:1.1rem 1.2rem;margin:1rem 0;background:var(--tile)}
+.rs-fail b{display:block;font:var(--hw) 1.25rem/1.2 var(--serif);margin-bottom:.3rem}
+
+/* ---------- roll-number search ---------- */
+.rs-form{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-end;margin:1.4rem 0 .4rem}
+.rs-form label{flex:1 1 12rem;display:flex;flex-direction:column;gap:.3rem;font:400 .66rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.rs-form input{font:400 1.7rem/1.2 var(--mono);letter-spacing:.14em;color:var(--ink);background:var(--inp);border:1px solid var(--line2);border-radius:var(--ro);box-shadow:var(--inset);padding:.6rem .85rem;width:100%}
+.rs-form input:focus{outline:none;border-color:var(--ink)}
+.rs-form input::placeholder{letter-spacing:.02em;font-size:1rem;color:var(--mut)}
+.rs-form .b{min-height:3.4rem;padding:.8rem 1.8rem}
+.rs-st{font-size:.88rem;color:var(--mut);margin:.2rem 0 0;min-height:1.4rem}
+.rs-card{margin:1.2rem 0 .4rem}
+.rs-card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;margin-bottom:.4rem}
+.rs-card .mk{text-align:right;margin-left:auto}
+.rs-card .mk b{display:block;font:var(--hw) 3.6rem/1 var(--serif);letter-spacing:-.03em;font-variant-numeric:lining-nums tabular-nums}
+.rs-card .mk span{display:block;margin-top:.3rem;font:400 .62rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.rs-card .nm{font:var(--hw) 1.9rem/1.15 var(--serif);letter-spacing:var(--hls);margin:.3rem 0 .1rem;text-transform:var(--ht);overflow-wrap:anywhere}
+.rs-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:1rem 0 .2rem}
+.rs-dl div{background:var(--tile);padding:.75rem .9rem}
+.rs-dl dt{font:400 .62rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.rs-dl dd{margin:.25rem 0 0;font:500 1.15rem/1.2 var(--sans);font-variant-numeric:lining-nums tabular-nums}
+.rs-card .actions{margin-top:1rem}
+.rs-card .again{font:400 .93rem var(--sans);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--ink);padding:0 0 .1rem;cursor:pointer}
+.rs-card .again:hover{color:var(--acc);border-bottom-color:var(--acc)}
+.rs-nf p{margin:0}
+.rs-nf{margin:1.2rem 0 .4rem}
+.rs-nf b{display:block;font:var(--hw) 1.5rem/1.2 var(--serif);margin-bottom:.4rem}
+@media (max-width:520px){.rs-bar{flex-wrap:nowrap;gap:.3rem;padding:.4rem}.rs-bar .b{padding:.4rem .6rem;min-width:2.2rem}.rs-bar .zl,.rs-bar .lb{display:none}.rs-bar input{width:3rem}.rs-card .mk{text-align:left}.rs-card .mk b{font-size:3rem}.rs-card .nm{font-size:1.6rem}.rs-pop h2{font-size:1.8rem}.rs-bar{top:.3rem}}

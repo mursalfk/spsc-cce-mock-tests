@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- path: results-search.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Search your roll number · SPSC CCE-2026 Screening Result</title>
+<meta name="description" content="Search the SPSC CCE-2026 Screening Test result by roll number: serial number, name, domicile and marks obtained. Unofficial copy of the published list.">
+<link rel="canonical" href="https://mursalfk.github.io/spsc-cce-mock-tests/results-search.html">
+<script src="assets/js/theme.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/results.css">
+</head>
+<body>
+<div class="wrap rs">
+<div class="site-top"><a class="back" href="results.html"><i data-ic="back"></i> Result list</a><div class="right"><a class="nav" href="index.html">All tests</a><span data-ui="ctl"></span></div></div>
+
+<div class="hero lead">
+<h1>Search your roll number.</h1>
+<p>Type the six-digit roll number printed on your admit card. You get your serial number, name, domicile and marks obtained, as listed in the Screening Test result.</p>
+</div>
+
+<form class="rs-form" id="f" autocomplete="off" novalidate>
+<label>Roll number<input id="q" name="roll" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="6" placeholder="e.g. 403020" aria-describedby="st" autofocus></label>
+<button class="b pri" type="submit">Search</button>
+</form>
+<p class="rs-st" id="st" role="status" aria-live="polite"></p>
+
+<div id="out"></div>
+
+<p class="rs-fine" id="fine">This search reads an unofficial copy of the list, typed out from the scanned official PDF by software. It can contain mistakes, so check your entry in the <a href="results.html">official PDF</a> too. The notice says the Commission may modify or correct the result at any stage; the current result is always on <a href="https://www.spsc.gov.pk" target="_blank" rel="noopener">www.spsc.gov.pk</a>.</p>
+
+<p class="foot">Unofficial practice site. Not affiliated with, endorsed by or connected to the Sindh Public Service Commission.<br><a href="results.html">Result list (PDF)</a> · <a href="index.html">Back to all tests</a></p>
+</div>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/results-search.js"></script>
+<script>document.querySelectorAll('[data-ic]').forEach(function(e){e.outerHTML=UI.icon(e.getAttribute('data-ic'))});</script>
+</body>
+</html>
